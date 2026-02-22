@@ -22,6 +22,7 @@ import '@mantine/core/styles.css';
 import '@mantine/dates/styles.css';
 import JobHistoryPage from './Pages/JobHistoryPage';
 import SignUpPage from './Pages/SignUpPage';
+import ProfilePage from './Pages/ProfilePage';
 
 
 
@@ -61,6 +62,7 @@ function App() {
         <Route path='/job-history' element={<JobHistoryPage/>}/>
         <Route path='/signup' element={<SignUpPage/>}/>
         <Route path='/login' element={<SignUpPage/>}/>
+        <Route path='/profile' element={<ProfilePage/>}/>
         
         <Route path='*' element={<HomePage/>}>
 
